@@ -1,3 +1,5 @@
+
+
 import socket
 def check_port(host, port):
     try:
@@ -13,11 +15,10 @@ def check_port(host, port):
         return False # erro de conexao
     
     
+ip = input("Digite o número de IP: ") 
+port = int(input("Digite a porta que deseja scanear: "))
 
-# Testando
-host = "172.16.33.41"
-port = 22
-if check_port(host, port):
-    print(f"Porta {port} ABERTA em {host}")
+if check_port(ip, port):
+    print(f"\nPorta {port} ABERTA em {ip}")
 else:
-    print(f"Porta {port} fechada em {host}")    
+    print(f"\nPorta {port} fechada em {ip}")    
